@@ -113,7 +113,7 @@ const LandingPage: React.FC = () => {
       </section>
 
       {/* Problem Categories */}
-      <section className="py-16 bg-gray-800/50">
+      <section className="py-16 bg-black">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h2 className="text-3xl md:text-4xl font-bold text-white">Specialized Problem Domains</h2>
@@ -125,7 +125,7 @@ const LandingPage: React.FC = () => {
             {categories.map((category, index) => (
               <div 
                 key={index}
-                className="bg-gray-700/40 p-6 rounded-xl border border-gray-600 hover:border-cyan-500/50 transition-all duration-300 hover:bg-gray-700/60"
+                className="bg-gray-900 p-6 rounded-xl border border-gray-800 hover:border-cyan-500/50 transition-all duration-300 hover:bg-gray-900"
               >
                 <div className="text-center">
                   <div className="w-12 h-12 bg-cyan-500/10 rounded-lg flex items-center justify-center mx-auto mb-4">
@@ -140,7 +140,7 @@ const LandingPage: React.FC = () => {
       </section>
 
       {/* Features */}
-      <section className="py-16">
+      <section className="py-16 bg-black">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h2 className="text-3xl md:text-4xl font-bold text-white">Powerful Features</h2>
@@ -152,7 +152,7 @@ const LandingPage: React.FC = () => {
             {features.map((feature, index) => (
               <div 
                 key={index}
-                className="bg-gray-800/50 p-8 rounded-2xl border border-gray-700 hover:border-cyan-500/50 transition-all duration-300 hover:bg-gray-800/70"
+                className="bg-gray-900 p-8 rounded-2xl border border-gray-800 hover:border-cyan-500/50 transition-all duration-300 hover:bg-gray-900"
               >
                 <div className="flex items-center justify-center w-16 h-16 bg-cyan-500/10 rounded-xl mb-6">
                   {feature.icon}
@@ -222,7 +222,7 @@ const LandingPage: React.FC = () => {
       </section>
 
       {/* Footer */}
-      <footer className="py-12 border-t border-gray-800">
+      <footer className="py-12 border-t border-gray-900 bg-black">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <div className="flex justify-center">
